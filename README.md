@@ -1,2 +1,2 @@
-# mi-primer-repositorio
+# mi-primer-README
 Primer repositorio de prueba para practicar el flujo de trabajo con Git y GitHub: creación de ramas, commits, pull requests y manejo de versiones.
